@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Store</title>
+  </head>
+  <body>
+
+    <header>
+      <div class="logo">Folio<span>.</span></div>
+      <div class="controls">
+        <label for="categories">Genre</label>
+        <select id="categories">
+          <option value="0">All</option>
+        </select>
+        <label for="count">Per page</label>
+        <select id="count">
+          <option value="10">10</option>
+          <option value="20">20</option>
+          <option value="50">50</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="hero-tag">Curated Collection</span>
+      <h1>Discover your<br/><em>next great read</em></h1>
+      <p>Browse our hand-picked selection of timeless classics and modern masterpieces.</p>
+    </section>
+
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-text">Collection</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <main>
+      <div class="books-grid"></div>
+    </main>
+
+    <div class="load-more-wrap">
+      <button id="loadMore">Load more</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
